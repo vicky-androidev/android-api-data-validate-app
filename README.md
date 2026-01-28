@@ -8,8 +8,9 @@ A simple Android application built with Kotlin that demonstrates two key feature
 ## 📸 Screenshots
 
 <div style="display: flex; justify-content: center;">
-  <img src="screenshots/main_screen.png" width="400" alt="Main Screen">
-  <img src="screenshots/zip-code_validation_result.png" width="400" alt="Postal code validation result">
+  <img src="screenshots/main_screen.png" width="250" alt="Main Screen">
+  <img src="screenshots/invalid.png" width="250" alt="Invalid result">
+  <img src="screenshots/zip-code_validation_result.png" width="250" alt="Postal code validation result">
 </div>
 
 ## ✨ Features
