@@ -69,6 +69,13 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginTop="35dp"
+        android:layout_marginHorizontal="50dp"
         android:gravity="center"
-        android:text="---" />
+        android:padding="16dp"
+        android:text="---"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        tools:background="@drawable/bg_result_valid"
+        tools:text="VALID"
+        tools:textColor="#4CAF50" />
 </LinearLayout>

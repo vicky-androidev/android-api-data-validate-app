@@ -144,11 +144,13 @@ class MainActivity : AppCompatActivity() {
 
     private fun updateResultView(isValid: Boolean, message: String? = null) {
         if (isValid) {
-            binding.tvResult.text = message ?: "CORRECT"
-            binding.tvResult.setTextColor(ContextCompat.getColor(this, R.color.green))
+            binding.tvResult.text = message ?: "VALID"
+            binding.tvResult.setTextColor(ContextCompat.getColor(this, R.color.green_dark))
+            binding.tvResult.background = ContextCompat.getDrawable(this, R.drawable.bg_result_valid)
         } else {
-            binding.tvResult.text = message ?: "INCORRECT"
-            binding.tvResult.setTextColor(ContextCompat.getColor(this, R.color.red))
+            binding.tvResult.text = message ?: "INVALID"
+            binding.tvResult.setTextColor(ContextCompat.getColor(this, R.color.red_dark))
+            binding.tvResult.background = ContextCompat.getDrawable(this, R.drawable.bg_result_invalid)
         }
     }
 }

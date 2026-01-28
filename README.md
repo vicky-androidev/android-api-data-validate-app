@@ -47,7 +47,7 @@ The application validates the following data formats, automatically changing the
 
 ## 🚀 How to Build and Run
 
-1.  Clone this repository: git clone https://github.com/vicky-androidev/DataValidator.git
+1.  Clone this repository: git clone https://github.com/vicky-androidev/android-api-data-validate-app
 2.  Open the project in Android Studio.
 3.  Let Gradle sync and download the required dependencies.
 4.  Run the application on an emulator or a physical Android device.
