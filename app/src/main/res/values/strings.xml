@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Data Validator</string>
+    <string-array name="options">
+        <item>zip-code</item>
+        <item>address</item>
+        <item>phone</item>
+        <item>email</item>
+        <item>pesel</item>
+        <item>idcard</item>
+        <item>forename&amp;surname</item>
+        <item>password </item>
+        <item>censorship</item>
+    </string-array>
+</resources>

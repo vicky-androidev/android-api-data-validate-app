@@ -1,0 +1,40 @@
+*.iml
+.idea/
+.gradle/
+local.properties
+captures/
+.DS_Store
+
+# Compiled code and APK
+/build/
+*.apk
+*.aab
+*.jar
+*.war
+
+# Files used by Gradle
+/gradlew
+/gradlew.bat
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio files
+.idea/caches/
+.idea/libraries/
+.idea/modules.xml
+.idea/workspace.xml
+.idea/navEditor.xml
+.idea/assetWizardSettings.xml
+
+# Files generated during native code compilation
+.externalNativeBuild
+.cxx
+
+# Logs and temporary files
+*.log
+
+# Folders for releases
+/release/
+
+# Plugin files
+app/google-services.json
+
